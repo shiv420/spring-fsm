@@ -5,5 +5,8 @@ public enum OrderStates {
     FULL_FILL,
     SHIPPED,
     NOTIFY,
-    DELIVERED
+    DELIVERED,
+    CANCELLED,
+    CREATE_CHECK
+
 }
